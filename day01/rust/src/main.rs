@@ -1,5 +1,3 @@
-
-fn main(){
+fn main() {
     println!("Advent of Code 2026 - Rust");
-
-}	
+}
