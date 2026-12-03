@@ -14,3 +14,8 @@ target/
 # OS
 .DS_Store
 Thumbs.db
+
+**/input.txt
+**/*:Zone.Identifier
+
+\ No newline at end of file
